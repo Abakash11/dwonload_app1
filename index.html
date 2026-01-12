@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Download | Smart Device Detection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>App Download Center</h1>
+            <p class="subtitle">Smart device and language detection for the best user experience</p>
+        </header>
+        
+        <div class="detection-info">
+            <div class="detection-item">
+                <div class="detection-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="detection-text">
+                    <div class="detection-label">Device Detected</div>
+                    <div class="detection-value" id="device-type">Detecting...</div>
+                </div>
+            </div>
+            
+            <div class="detection-item">
+                <div class="detection-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="detection-text">
+                    <div class="detection-label">Language Detected</div>
+                    <div class="detection-value" id="language-type">Detecting...</div>
+                </div>
+            </div>
+            
+            <div class="detection-item">
+                <div class="detection-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="detection-text">
+                    <div class="detection-label">Store Display</div>
+                    <div class="detection-value" id="store-display">Determining...</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-card">
+            <h2 class="app-title" id="app-title">My Awesome App</h2>
+            <p class="app-description" id="app-description">
+                This is a sample app description that will change based on the detected language.
+                The app provides amazing features to improve your productivity and entertainment.
+            </p>
+            
+            <div class="download-section">
+                <h3 class="download-title" id="download-title">Download Now</h3>
+                <div class="store-icons" id="store-icons">
+                    <!-- Store icons will be dynamically inserted here -->
+                </div>
+            </div>
+            
+            <div class="language-selector">
+                <p style="width:100%; margin-bottom:10px; color:#666;">Change language (for testing):</p>
+                <button class="language-btn active" data-lang="en">English</button>
+                <button class="language-btn" data-lang="bn">বাংলা (Bengali)</button>
+                <button class="language-btn" data-lang="de">Deutsch (German)</button>
+            </div>
+        </div>
+ 
+        
+        <footer>
+            <p>Device & Language Detection Test Task | Implementation time: ~4 hours</p>
+        </footer>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
